@@ -8,6 +8,7 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![No build step](https://img.shields.io/badge/build_step-none-7c3aed?style=for-the-badge)
+
 [Live site](https://tanish0809.github.io/my-portfolio/) 
 [LinkedIn](https://www.linkedin.com/in/tanish-jaiswal-a63400426/) · [Email](mailto:2630btech2102@kiet.edu)
 
