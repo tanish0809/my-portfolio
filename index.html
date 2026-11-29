@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tanish Kr. Jaiswal - B.Tech CSE AIML engineering student portfolio.">
+  <meta name="author" content="Tanish Kr. Jaiswal">
+  <meta name="theme-color" content="#f7f2ea">
+
+  <title>Tanish Kr. Jaiswal | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..800;1,9..144,500..700&family=DM+Sans:wght@400;500;600;700&family=Caveat:wght@500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Apply saved theme + accent before first paint (no flash) -->
+  <script>
+    try {
+      var t = localStorage.getItem("theme");
+      if (t) document.documentElement.setAttribute("data-theme", t);
+      else if (window.matchMedia("(prefers-color-scheme: dark)").matches)
+        document.documentElement.setAttribute("data-theme", "dark");
+
+      var a = localStorage.getItem("accentHue");
+      if (a) document.documentElement.style.setProperty("--h", a);
+    } catch (e) {}
+  </script>
+</head>
+
+<body>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="home">
+    <div class="nav-wrap">
+
+      <a class="brand" href="#home" aria-label="Back to top">
+        <span class="brand-mark">tj<i></i></span>
+        <span class="brand-copy">
+          <strong>Tanish Kr. Jaiswal</strong>
+          <small>AIML Engineering Student</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#recommendations">Recommendations</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+
+        <button class="kbd-btn" id="paletteOpen" type="button" aria-label="Open quick menu">
+          <span class="kbd-label">Quick menu</span>
+          <kbd id="kbdHint">Ctrl K</kbd>
+        </button>
+
+        <div class="accent-wrap">
+          <button class="icon-btn" id="accentBtn" type="button" aria-label="Change accent colour" aria-expanded="false" title="Accent colour">
+            <span class="accent-dot"></span>
+          </button>
+          <div class="accent-pop" id="accentPop" hidden></div>
+        </div>
+
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to dark mode" title="Toggle theme">
+          <span class="icon-moon">🌙</span>
+          <span class="icon-sun">☀️</span>
+        </button>
+
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+      </div>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero section-shell">
+
+      <div class="hero-copy reveal">
+
+        <div class="hero-pills">
+          <p class="pill"><span id="greetingEmoji">👋</span> <span id="greetingText">Welcome to my corner of the internet</span></p>
+          <p class="pill pill-live"><span class="pulse-dot"></span> Open to learning &amp; collaborating</p>
+        </div>
+
+        <h1>
+          Hi, I'm
+          <span class="scribble">Tanish
+            <svg viewBox="0 0 220 16" preserveAspectRatio="none" aria-hidden="true"><path d="M3 11 C 35 3, 70 15, 108 8 S 175 3, 217 10" /></svg>
+          </span>.<br>
+          I turn ideas into<br>
+          <span class="typed-wrap"><span id="typedText" class="typed"></span><span class="cursor">|</span></span>
+        </h1>
+
+        <p class="hero-text">
+          I'm an Artificial Intelligence and Machine Learning engineering student who
+          enjoys learning, building projects, and solving real problems with technology.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">See my work <span>↗</span></a>
+          <a class="button button-ghost" href="#contact">Let's connect</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat"><strong data-count="3">0</strong><span>Projects built</span></div>
+          <div class="stat"><strong data-count="8" data-suffix="+">0</strong><span>Technologies</span></div>
+          <div class="stat"><strong data-count="2026">0</strong><span>B.Tech journey began</span></div>
+        </div>
+
+      </div>
+
+
+      <div class="hero-art reveal" style="--delay: 0.15s" id="heroArt">
+
+        <span class="doodle-note" aria-hidden="true">
+          that's me!
+          <svg viewBox="0 0 90 70"><path d="M5 8 C 30 0, 70 15, 78 52" /><path d="M64 44 L78 54 L84 36" /></svg>
+        </span>
+
+        <figure class="polaroid" id="polaroid">
+          <span class="tape" aria-hidden="true"></span>
+          <img src="profile.jpg" alt="Photo of Tanish Kr. Jaiswal">
+          <figcaption>Tanish ✌️</figcaption>
+        </figure>
+
+        <span class="sticker sticker-a">AI / ML</span>
+        <span class="sticker sticker-b">IoT</span>
+        <span class="sticker sticker-c">B.Tech CSE</span>
+
+      </div>
+
+    </section>
+
+
+    <!-- ============ TICKER ============ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>HTML5</span><i>✦</i><span>CSS3</span><i>✦</i><span>JavaScript</span><i>✦</i><span>C</span><i>✦</i><span>C++</span><i>✦</i><span>Python</span><i>✦</i><span>Arduino IDE</span><i>✦</i><span>GitHub</span><i>✦</i><span>ESP32</span><i>✦</i><span>ESP8266</span><i>✦</i><span>IoT</span><i>✦</i><span>Computer Vision</span><i>✦</i>
+        </div>
+        <div class="ticker-group">
+          <span>HTML5</span><i>✦</i><span>CSS3</span><i>✦</i><span>JavaScript</span><i>✦</i><span>C</span><i>✦</i><span>C++</span><i>✦</i><span>Python</span><i>✦</i><span>Arduino IDE</span><i>✦</i><span>GitHub</span><i>✦</i><span>ESP32</span><i>✦</i><span>ESP8266</span><i>✦</i><span>IoT</span><i>✦</i><span>Computer Vision</span><i>✦</i>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section-shell about-section" id="about">
+
+      <div class="section-heading reveal">
+        <span class="section-no">01 / about</span>
+        <h2>A little <span class="hl">about me</span></h2>
+      </div>
+
+      <div class="about-grid">
+
+        <div class="about-content reveal">
+
+          <h3>Hi, I'm Tanish! <span class="wave">👋</span></h3>
+
+          <p>
+            I am a B.Tech student specializing in Artificial Intelligence and Machine Learning.
+            I am at the beginning of my engineering journey and excited to strengthen my
+            programming, web development, and problem-solving skills.
+          </p>
+
+          <p>
+            I enjoy working on practical ideas that connect software with the real world.
+            My recent project experience includes <strong>EarthSync</strong>, an IoT-based
+            safety monitoring prototype designed to alert people about potentially hazardous
+            environmental conditions.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight"><span>💡</span><div><strong>Curious learner</strong><small>Always exploring new tech</small></div></div>
+            <div class="highlight"><span>🤝</span><div><strong>Team player</strong><small>Ideas, questions, results</small></div></div>
+            <div class="highlight"><span>🧩</span><div><strong>Problem solver</strong><small>Practical, real-world focus</small></div></div>
+          </div>
+
+        </div>
+
+
+        <div class="about-side reveal" style="--delay: 0.12s">
+
+          <div class="code-card">
+            <div class="code-top">
+              <div class="code-dots"><i></i><i></i><i></i></div>
+              <span class="code-file">tanish.js</span>
+            </div>
+            <div class="code-body">
+              <div class="code-line"><span class="k">const</span> <span class="v">tanish</span> = {</div>
+              <div class="code-line in">role: <b>"AIML Student"</b>,</div>
+              <div class="code-line in">college: <b>"KIET"</b>,</div>
+              <div class="code-line in">location: <b>"Ghaziabad"</b>,</div>
+              <div class="code-line in">focus: [<b>"IoT"</b>, <b>"AI"</b>, <b>"Web"</b>],</div>
+              <div class="code-line in">curious: <span class="k">true</span></div>
+              <div class="code-line">};</div>
+              <div class="code-line muted">// learn(); build(); repeat();</div>
+            </div>
+          </div>
+
+          <div class="now-card">
+            <h4 class="hand">right now…</h4>
+            <ul>
+              <li><span>📖 Learning</span><strong>Python &amp; computer vision</strong></li>
+              <li><span>🔧 Building</span><strong>IoT projects with ESP32 / ESP8266</strong></li>
+              <li><span>🎓 Studying</span><strong>B.Tech CSE (AIML) at KIET</strong></li>
+            </ul>
+            <div class="clock">
+              <span class="clock-icon" id="clockIcon">🌙</span>
+              <span><strong id="localTime">--:--</strong> <small>in Ghaziabad (IST)</small></span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section-shell skills-section" id="skills">
+
+      <div class="section-heading reveal">
+        <span class="section-no">02 / skills</span>
+        <h2>Skills &amp; <span class="hl">technologies</span></h2>
+        <p class="section-subtitle">Skills I am learning and practising. I'll keep updating this section as I grow.</p>
+      </div>
+
+      <div class="tabs reveal" role="group" aria-label="Filter skills" id="skillTabs">
+        <button class="tab active" type="button" data-skill="all">All</button>
+        <button class="tab" type="button" data-skill="web">Web</button>
+        <button class="tab" type="button" data-skill="code">Programming</button>
+        <button class="tab" type="button" data-skill="tools">Embedded &amp; Tools</button>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-card reveal" data-group="web">
+          <i class="devicon-html5-plain colored"></i>
+          <strong>HTML5</strong>
+          <small>Web structure</small>
+        </div>
+
+        <div class="skill-card reveal" data-group="web" style="--delay: 0.05s">
+          <i class="devicon-css3-plain colored"></i>
+          <strong>CSS3</strong>
+          <small>Web styling</small>
+        </div>
+
+        <div class="skill-card reveal" data-group="web" style="--delay: 0.1s">
+          <i class="devicon-javascript-plain colored"></i>
+          <strong>JavaScript</strong>
+          <small>Interactivity</small>
+        </div>
+
+        <div class="skill-card reveal" data-group="code" style="--delay: 0.15s">
+          <i class="devicon-c-plain colored"></i>
+          <strong>C</strong>
+          <small>Programming basics</small>
+        </div>
+
+        <div class="skill-card reveal" data-group="code">
+          <i class="devicon-cplusplus-plain colored"></i>
+          <strong>C++</strong>
+          <small>Problem solving</small>
+        </div>
+
+        <div class="skill-card reveal" data-group="code" style="--delay: 0.05s">
+          <span class="learning-tag">learning</span>
+          <i class="devicon-python-plain colored"></i>
+          <strong>Python</strong>
+          <small>Learning</small>
+        </div>
+
+        <div class="skill-card reveal" data-group="tools" style="--delay: 0.1s">
+          <i class="devicon-arduino-plain colored"></i>
+          <strong>Arduino IDE</strong>
+          <small>IoT programming</small>
+        </div>
+
+        <div class="skill-card reveal" data-group="tools" style="--delay: 0.15s">
+          <i class="devicon-github-original"></i>
+          <strong>GitHub</strong>
+          <small>Version control</small>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section-shell education-section" id="education">
+
+      <div class="section-heading reveal">
+        <span class="section-no">03 / education</span>
+        <h2>My <span class="hl">academic journey</span></h2>
+        <p class="section-subtitle">My educational background and academic achievements.</p>
+      </div>
+
+      <div class="timeline">
+
+        <article class="education-card reveal">
+          <span class="timeline-dot">🎓</span>
+          <div class="education-body">
+            <div class="education-main">
+              <span class="education-year">2026 – Present</span>
+              <h3>Bachelor of Technology</h3>
+              <h4>KIET Deemed to be University</h4>
+              <p>B.Tech in Computer Science and Engineering (Artificial Intelligence and Machine Learning).</p>
+            </div>
+            <div class="education-side">
+              <span class="education-status">● Currently Pursuing</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="education-card reveal">
+          <span class="timeline-dot">📚</span>
+          <div class="education-body">
+            <div class="education-main">
+              <span class="education-year">2026</span>
+              <h3>Class XII – Senior Secondary</h3>
+              <h4>Jharkhand Academic Council</h4>
+              <p>Completed Senior Secondary Education.</p>
+            </div>
+            <div class="education-side">
+              <div class="education-score" style="--score: 87.6%">
+                <strong>87.6%</strong>
+                <small>Academic Score</small>
+                <div class="score-bar"><i></i></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="education-card reveal">
+          <span class="timeline-dot">🏫</span>
+          <div class="education-body">
+            <div class="education-main">
+              <span class="education-year">2023</span>
+              <h3>Class X – Secondary</h3>
+              <h4>Jawahar Navodaya Vidyalaya, Dhanbad</h4>
+              <p>Completed Secondary Education.</p>
+            </div>
+            <div class="education-side">
+              <div class="education-score" style="--score: 90.2%">
+                <strong>90.2%</strong>
+                <small>Academic Score</small>
+                <div class="score-bar"><i></i></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section-shell projects-section" id="projects">
+
+      <div class="section-heading reveal">
+        <span class="section-no">04 / projects</span>
+        <h2>Things I've <span class="hl">built</span></h2>
+        <p class="section-subtitle">A few projects and hands-on experiments from my learning journey.</p>
+      </div>
+
+      <div class="project-toolbar reveal">
+
+        <div class="tabs" role="group" aria-label="Filter projects" id="projectTabs">
+          <button class="tab active" type="button" data-filter="all">All</button>
+          <button class="tab" type="button" data-filter="iot">IoT</button>
+          <button class="tab" type="button" data-filter="ai">AI</button>
+        </div>
+
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="projectSearch" placeholder="Search projects or tools…" aria-label="Search projects">
+        </label>
+
+      </div>
+
+      <div class="project-grid" id="projectGrid">
+
+        <article class="project-card reveal" data-category="iot">
+          <div class="project-top">
+            <span class="project-icon">🌍</span>
+            <span class="project-type">IoT · Safety</span>
+          </div>
+          <span class="project-no">No. 01</span>
+          <h3>EarthSync — Smart Safety Monitor</h3>
+          <p>
+            An IoT-based prototype using an ESP8266 and sensors to monitor environmental
+            conditions such as temperature, humidity, smoke/gas indications, and rising water levels.
+          </p>
+          <div class="project-tags">
+            <span>ESP8266</span>
+            <span>Arduino IDE</span>
+            <span>IoT Sensors</span>
+          </div>
+          <button class="details-btn" type="button">Details <span>↗</span></button>
+        </article>
+
+        <article class="project-card reveal" data-category="iot" style="--delay: 0.08s">
+          <div class="project-top">
+            <span class="project-icon">💡</span>
+            <span class="project-type">IoT · Embedded Systems</span>
+          </div>
+          <span class="project-no">No. 02</span>
+          <h3>Smart Room Light Controller</h3>
+          <p>
+            An ESP32-based smart lighting system featuring automatic motion and brightness
+            detection, along with voice-controlled ON/OFF functionality. It combines
+            sensor-based automation with convenient voice interaction.
+          </p>
+          <div class="project-tags">
+            <span>ESP32</span>
+            <span>Ultrasonic Sensor</span>
+            <span>LDR</span>
+            <span>Voice Control</span>
+            <span>IoT</span>
+          </div>
+          <button class="details-btn" type="button">Details <span>↗</span></button>
+        </article>
+
+        <article class="project-card reveal" data-category="ai" style="--delay: 0.16s">
+          <div class="project-top">
+            <span class="project-icon">🧠</span>
+            <span class="project-type">AI · Computer Vision</span>
+          </div>
+          <span class="project-no">No. 03</span>
+          <h3>Object Detection Experiment</h3>
+          <p>
+            A beginner-friendly exploration of object detection, connecting a camera-based
+            input with software that can identify and locate objects in an image or video stream.
+          </p>
+          <div class="project-tags">
+            <span>Python</span>
+            <span>Computer Vision</span>
+            <span>AI/ML</span>
+          </div>
+          <button class="details-btn" type="button">Details <span>↗</span></button>
+        </article>
+
+      </div>
+
+      <p class="empty-state" id="projectEmpty" hidden>Nothing matches that search — try another word ✍️</p>
+
+    </section>
+
+
+    <!-- ============ RECOMMENDATIONS ============ -->
+    <section class="section-shell recommendations-section" id="recommendations">
+
+      <div class="section-heading reveal">
+        <span class="section-no">05 / kind words</span>
+        <h2><span class="hl">Recommendations</span></h2>
+        <p class="section-subtitle">Encouragement and feedback from people I learn and work with.</p>
+      </div>
+
+      <div class="recommendation-grid" id="recommendationList">
+
+        <article class="recommendation-card reveal">
+          <p>
+            Tanish is enthusiastic about learning new technologies and approaches challenges
+            with curiosity. He is willing to put in the effort to understand concepts.
+          </p>
+          <strong>— Peer feedback</strong>
+        </article>
+
+        <article class="recommendation-card reveal" style="--delay: 0.08s">
+          <p>
+            Working with Tanish on a project is a positive experience. He contributes ideas,
+            asks questions, and stays interested in improving the final result.
+          </p>
+          <strong>— Project teammate</strong>
+        </article>
+
+        <article class="recommendation-card reveal" style="--delay: 0.16s">
+          <p>
+            Tanish shows a practical mindset and an eagerness to explore how engineering
+            concepts can solve real-world problems.
+          </p>
+          <strong>— Learning collaborator</strong>
+        </article>
+
+      </div>
+
+      <div class="recommendation-form-wrap reveal">
+
+        <div>
+          <span class="section-no">add your thoughts</span>
+          <h3>Leave a recommendation</h3>
+          <p class="form-note">
+            It will appear in the section above. Notes are saved on this device only,
+            and you can delete your own with the × button.
+          </p>
+        </div>
+
+        <form id="recommendationForm">
+          <input type="text" id="visitorName" placeholder="Your name (optional)" aria-label="Your name" maxlength="40">
+          <div class="field">
+            <textarea id="visitorMessage" placeholder="Write your recommendation..." rows="4" required minlength="5" maxlength="400" aria-label="Your recommendation"></textarea>
+            <span class="counter" id="visitorCount">0/400</span>
+          </div>
+          <button class="button button-primary" type="submit">Submit recommendation <span>↗</span></button>
+        </form>
+
+      </div>
+
+    </section>
+
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section-shell contact-section" id="contact">
+
+      <div class="section-heading reveal">
+        <span class="section-no">06 / contact</span>
+        <h2>Get in <span class="hl">touch</span></h2>
+        <p class="section-subtitle">Have an idea, opportunity, or just want to connect? I'd love to hear from you.</p>
+      </div>
+
+      <div class="contact-grid">
+
+        <div class="contact-info reveal">
+
+          <h3>Let's talk about something great!</h3>
+
+          <p>
+            I am always interested in connecting with people, exploring new technologies,
+            collaborating on projects, and learning new things.
+          </p>
+
+          <div class="contact-item">
+            <span class="contact-icon">✉️</span>
+            <span class="contact-text">
+              <strong>Email</strong>
+              <a href="mailto:2630btech2102@kiet.edu">2630btech2102@kiet.edu</a>
+            </span>
+            <button class="copy-btn" id="copyEmail" type="button">Copy</button>
+          </div>
+
+          <a class="contact-item" href="https://www.linkedin.com/in/tanish-jaiswal-a63400426/" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon">💼</span>
+            <span class="contact-text">
+              <strong>LinkedIn</strong>
+              <small>Connect with me professionally</small>
+            </span>
+            <span class="go">↗</span>
+          </a>
+
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <span class="contact-text">
+              <strong>Location</strong>
+              <small>Ghaziabad, Uttar Pradesh, India</small>
+            </span>
+          </div>
+
+        </div>
+
+        <div class="contact-form-card reveal" style="--delay: 0.12s">
+
+          <h3>Send me a message</h3>
+
+          <form id="contactForm" novalidate>
+            <input type="text" id="contactName" placeholder="Your Name" required autocomplete="name">
+            <input type="email" id="contactEmail" placeholder="Your Email Address" required autocomplete="email">
+            <div class="field">
+              <textarea id="contactMessage" rows="5" placeholder="Write your message here..." minlength="10" maxlength="600" required></textarea>
+              <span class="counter" id="contactCount">0/600</span>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="button button-primary">Send message <span>↗</span></button>
+              <button type="button" class="button button-ghost" id="copyMessage">Copy message</button>
+            </div>
+          </form>
+
+          <p class="contact-note" id="contactStatus" role="status" aria-live="polite">I'll be happy to hear from you!</p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-hand">thanks for stopping by ✌️</p>
+      <p>Designed &amp; built by <strong>Tanish Kr. Jaiswal</strong> | © <span id="year"></span></p>
+      <p class="footer-hint">Psst — press <kbd>Ctrl K</kbd> for the quick menu, or try the Konami code ↑ ↑ ↓ ↓ ← → ← → B A</p>
+    </div>
+  </footer>
+
+
+  <!-- BACK TO TOP (with progress ring) -->
+  <a href="#home" class="home-button" id="homeButton" aria-label="Go to top" title="Go to top">
+    <svg class="ring" viewBox="0 0 48 48" aria-hidden="true">
+      <circle class="ring-bg" cx="24" cy="24" r="21" />
+      <circle class="ring-fg" id="ringFg" cx="24" cy="24" r="21" />
+    </svg>
+    <span>↑</span>
+  </a>
+
+
+  <!-- SNACKBAR -->
+  <div class="snackbar" id="snackbar" role="status" aria-live="polite"></div>
+
+  <!-- CONFETTI -->
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+
+  <!-- ============ LAYERS (modals) ============ -->
+
+  <!-- Quick menu / command palette -->
+  <div class="layer palette-layer" id="palette" hidden>
+    <div class="layer-backdrop" data-close></div>
+    <div class="layer-box palette-box" role="dialog" aria-modal="true" aria-label="Quick menu">
+      <input type="text" id="paletteInput" placeholder="Where do you want to go? Try “projects”, “dark”, “email”…" autocomplete="off" aria-label="Search commands" role="combobox" aria-expanded="true" aria-controls="paletteList">
+      <ul id="paletteList" role="listbox"></ul>
+      <p class="palette-hint"><kbd>↑</kbd><kbd>↓</kbd> navigate · <kbd>Enter</kbd> select · <kbd>Esc</kbd> close</p>
+    </div>
+  </div>
+
+  <!-- Project details -->
+  <div class="layer" id="projectModal" hidden>
+    <div class="layer-backdrop" data-close></div>
+    <div class="layer-box modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" data-close aria-label="Close">×</button>
+      <div class="modal-head">
+        <span class="project-icon" id="modalIcon">🌍</span>
+        <span class="project-type" id="modalType"></span>
+      </div>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <div class="project-tags" id="modalTags"></div>
+      <div class="modal-actions">
+        <button class="button button-primary" type="button" id="modalAsk">Ask me about this <span>↗</span></button>
+        <button class="button button-ghost" type="button" data-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Recommendation success -->
+  <div class="layer" id="successLayer" hidden>
+    <div class="layer-backdrop" data-close></div>
+    <div class="layer-box success-box" role="alertdialog" aria-modal="true" aria-labelledby="successTitle">
+      <div class="toast-check">✓</div>
+      <strong id="successTitle">Thank you for leaving a recommendation!</strong>
+      <button id="toastClose" type="button" data-close>OK</button>
+    </div>
+  </div>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
